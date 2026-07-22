@@ -35,9 +35,11 @@ const config: Config = {
         },
       },
       fontFamily: {
-        display: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-        body: ['Inter', 'system-ui', 'sans-serif'],
-        data: ['"IBM Plex Mono"', 'ui-monospace', 'monospace'],
+        // These variables are defined by next/font in app/layout.tsx —
+        // fonts are self-hosted at build time, no runtime Google Fonts call.
+        display: ['var(--font-display)', 'system-ui', 'sans-serif'],
+        body: ['var(--font-body)', 'system-ui', 'sans-serif'],
+        data: ['var(--font-data)', 'ui-monospace', 'monospace'],
       },
       borderRadius: {
         card: '1rem',
